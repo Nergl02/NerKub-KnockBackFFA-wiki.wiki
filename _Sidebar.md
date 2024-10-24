@@ -2,17 +2,17 @@
 * [Home](https://github.com/Nergl02/KnockBackFFA/wiki)
 
 **Placeholders**
-* [Player Placeholders](https://github.com/Nergl02/KnockBackFFA/wiki/Placeholders#player-placeholders)
-* [Arena Placeholders](https://github.com/Nergl02/KnockBackFFA/wiki/Placeholders#arena-placeholders)
+* [Player Placeholders](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Placeholders#player-placeholders)
+* [Arena Placeholders](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Placeholders#arena-placeholders)
 
 **Arena**
-* [Creating Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#creating-arena)
-* [Editing Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#editing-arena)
-* [Removing Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#removing-arena)
+* [Creating Arena](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Arena#creating-arena)
+* [Editing Arena](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Arena#editing-arena)
+* [Removing Arena](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Arena#removing-arena)
 
 **Commands & Permissions**
-* [Arena Permissions](https://github.com/Nergl02/KnockBackFFA/wiki/Commands-&-Permissions#arena-permissions)
-* [Admin Permissions](https://github.com/Nergl02/KnockBackFFA/wiki/Commands-&-Permissions#admin-permissions)
+* [Arena Permissions](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Commands-&-Permissions#arena-permissions)
+* [Admin Permissions](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Commands-&-Permissions#admin-permissions)
 
 **Settings**
 * config.yml
