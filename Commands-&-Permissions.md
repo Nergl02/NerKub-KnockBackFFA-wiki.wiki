@@ -14,3 +14,11 @@
 **/knbffa setarenaspawn <arenaName>** - Sets the spawn location for the specified arena based on your current position
 
 **/knbffa removearena <arenaName>** - Deletes an existing arena, including its spawn and boundaries
+
+## Player Commands
+
+**/knbffa** - Displays the list of available commands for the plugin
+
+**/knbffa shop** - Opens the in-game shop where players can purchase custom items using coins
+
+**/knbffa menu** - Opens an interactive menu where players can manage their personal settings, view statistics and customize their gameplay experience
