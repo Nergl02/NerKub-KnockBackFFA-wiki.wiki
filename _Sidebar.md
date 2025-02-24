@@ -11,7 +11,9 @@
 * [Removing Arena](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Arena#removing-arena)
 
 **Commands & Permissions**
+* [Admin Commands](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Commands-&-Permissions#admin-commands)
 * [Admin Permissions](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Commands-&-Permissions#admin-permissions)
+* [Player Commands](https://github.com/Nergl02/NerKub-KnockBackFFA-wiki/wiki/Commands-&-Permissions#player-commands)
 
 **Settings**
 * config.yml
